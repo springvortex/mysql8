@@ -4,9 +4,6 @@ on:
   push:
     branches:
       - main
-  discussion_comment:
-    types:
-      - created
   workflow_dispatch:
 
 permissions:
@@ -46,7 +43,6 @@ jobs:
           bundle install
           JEKYLL_ENV=production bundle exec jekyll build --destination _site
           npm ci
-          npm run latest-comments -- _site
           POPULAR_COUNTER_ENDPOINT=https://abacus.jasoncameron.dev \
           POPULAR_COUNTER_NAMESPACE=uhaiin.com/mysql8 \
           npm run popular -- _site
