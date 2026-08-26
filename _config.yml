@@ -18,6 +18,8 @@ exclude: ['CNAME', 'README.md', 'LICENSE', '_site', 'dist', 'source-assets', 'Ge
 url: 'https://uhaiin.com/mysql8'
 domainUrl: 'https://uhaiin.com'
 baseurl: '/mysql8'
+# 首页文章排序：asc 为由远及近，desc 为由近及远
+homePostOrder: 'asc'
 
 # 搜索平台站点验证码；留空时不输出验证标签
 googleSiteVerification: ''

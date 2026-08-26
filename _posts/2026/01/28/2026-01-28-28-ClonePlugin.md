@@ -6,7 +6,6 @@ date: 2026-01-28
 description: 《MySQL 8.0 源码与内核实战》第 28 章：Clone Plugin。
 ---
 这是《MySQL 8.0 源码与内核实战》的独立章节版。本章从概念、实操和生产排查三个视角展开，代码块保留了原书可直接运行的版本。
-{% raw %}
 Clone Plugin 用于物理克隆本地或远程实例数据，是快速搭建从库和 MGR 成员的常用方式。
 
 ### 28.1 方式
@@ -102,4 +101,3 @@ Clone Plugin 提供物理克隆能力，适合快速重建从库和 MGR 成员�
 3. Clone 与 XtraBackup 的适用场景有什么不同？
 4. donor 和 recipient 各需要什么权限？
 5. 为什么 Clone 不能替代多时间点备份？
-{% endraw %}

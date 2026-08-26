@@ -6,7 +6,6 @@ date: 2026-01-17
 description: 《MySQL 8.0 源码与内核实战》第 17 章：Change Buffer 与 AHI。
 ---
 这是《MySQL 8.0 源码与内核实战》的独立章节版。本章从概念、实操和生产排查三个视角展开，代码块保留了原书可直接运行的版本。
-{% raw %}
 Change Buffer 优化二级索引写入，AHI 加速热点页内记录定位。两者都受访问模式影响，并非总是有效。
 
 ### 17.1 Change Buffer
@@ -162,4 +161,3 @@ Change Buffer 用延迟合并降低冷二级索引写入 IO，AHI 用哈希降�
 3. AHI 对范围查询为什么收益有限？
 4. 如何判断 AHI 是否引发争用？
 5. 内存充足时 Change Buffer 是否一定有收益？
-{% endraw %}
